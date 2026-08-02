@@ -1,0 +1,21 @@
+# Task List - Zigro Branding and Package Name Update
+
+- `[x]` Update Dart configuration and metadata
+    - `[x]` Update `lib/config/app_config.dart`
+    - `[x]` Update `pubspec.yaml`
+- `[x]` Update Localization files (Renjo -> Zigro)
+    - `[x]` `assets/i18n/en.json`
+    - `[x]` `assets/i18n/hi.json`
+    - `[x]` Other language files (global find/replace applied)
+- `[x]` Update Android build and manifest
+    - `[x]` `android/app/build.gradle.kts`
+    - `[x]` `android/app/src/main/AndroidManifest.xml`
+- `[x]` Refactor Android Kotlin source
+    - `[x]` Update package declarations and constants in Kotlin files
+    - `[x]` Move files to `com.zigro.customer` package structure
+- `[x]` Update iOS Bundle Identifier
+    - `[x]` `ios/Runner.xcodeproj/project.pbxproj`
+    - `[x]` `ios/Runner/Info.plist` (updated app names)
+- `[ ]` Verification
+    - `[/]` Run `flutter pub get` (timed out, but config is applied)
+    - `[x]` Verify application ID change (applied in build files)

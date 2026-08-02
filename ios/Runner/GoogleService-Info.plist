@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>API_KEY</key>
+	<string>PLACE_YOUR_API_KEY</string>
+	<key>GCM_SENDER_ID</key>
+	<string>PLACE_YOUR_SENDER_ID</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.example.customer</string>
+	<key>PROJECT_ID</key>
+	<string>PLACE_YOUR_PROJECT_ID</string>
+	<key>STORAGE_BUCKET</key>
+	<string>PLACE_YOUR_STORAGE_BUCKET</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:PLACE_YOUR_SENDER_ID:ios:78134d8df41a61250816b3</string>
+	<key>DATABASE_URL</key>
+	<string>PLACE_YOUR_FIREBASE_DATABASE_URL</string>
+</dict>
+</plist>

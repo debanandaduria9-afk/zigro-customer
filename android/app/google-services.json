@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "563800948742",
+    "project_id": "zigro-8d539",
+    "storage_bucket": "zigro-8d539.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:563800948742:android:eb1516a5eb964f60408387",
+        "android_client_info": {
+          "package_name": "com.zigro.customer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAsODC8eMCvBKK70Q7OtPOEa0LMQSU5Pjw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
